@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:hive_exmaple/screen/main_screen.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-
 import 'constants/string_constants.dart';
 
 Future<void> main() async {
@@ -12,6 +11,9 @@ Future<void> main() async {
 
   // Open the Hive box to store items
   await Hive.openBox(StringConstants.hiveBox);
+
+  // Open the Hive box to store tasks
+  await Hive.openBox(StringConstants.taskHiveBox);
 
   runApp(const MyApp());
 }

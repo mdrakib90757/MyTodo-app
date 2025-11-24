@@ -29,6 +29,7 @@ class HiveController {
         .toList();
   }
 
+  // Create a new item in Hive
   Future<void> createItem({required Item item}) async {
     try {
       await hiveBox.add(item.toMap());
@@ -39,6 +40,7 @@ class HiveController {
     }
   }
 
+  // Edit an existing item in Hive
   Future<void> editItem({required Item item, required int itemKey}) async {
     try {
       hiveBox.put(itemKey, item.toMap());
@@ -50,6 +52,7 @@ class HiveController {
     }
   }
 
+  // Delete an item from Hive
   Future<void> deleteItem({required int key, bool shouldPop = true}) async {
     try {
       await hiveBox.delete(key);
@@ -63,6 +66,7 @@ class HiveController {
     }
   }
 
+  // Clear all items from Hive
   Future<void> clearItems() async {
     try {
       await hiveBox.clear();
@@ -72,9 +76,10 @@ class HiveController {
     }
   }
 
+  // After an action, refresh UI and close modals
   void afterAction(String keyword) {
     toastInfo(msg: 'Item $keyword successfully', status: Status.success);
-    fetchDataFunction(); // Refresh UI
-    Navigator.of(context).pop(); // Close modals
+    fetchDataFunction();
+    Navigator.of(context).pop();
   }
 }

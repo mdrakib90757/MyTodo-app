@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:hive_exmaple/constants/text_style/text_style.dart';
 import 'package:hive_exmaple/utils/color.dart';
 
+// full screen image viewer with zoom and pan functionality
 class FullScreenImageScreen extends StatelessWidget {
   final String imagePath;
 
@@ -21,6 +22,7 @@ class FullScreenImageScreen extends StatelessWidget {
           onPressed: () => Navigator.of(context).pop(),
         ),
       ),
+      // display image with zoom and pan functionality
       body: Padding(
         padding: const EdgeInsets.all(8.0),
         child: Center(

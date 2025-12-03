@@ -10,3 +10,4 @@ void toastInfo({required String msg, required Status status}) {
     gravity: ToastGravity.TOP,
   );
 }
+

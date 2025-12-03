@@ -4,8 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:hive/hive.dart';
 import 'package:hive_exmaple/constants/enums/status.dart';
 import 'package:hive_exmaple/constants/string_constants.dart';
-import 'package:hive_exmaple/constants/text_style/text_style.dart'
-    show AppTextStyles;
+import 'package:hive_exmaple/constants/text_style/text_style.dart'show AppTextStyles;
 import 'package:hive_exmaple/controller/task_controller.dart';
 import 'package:hive_exmaple/model/item.dart';
 import 'package:hive_exmaple/screen/widgets/are_you_sure.dart';
@@ -13,8 +12,6 @@ import 'package:hive_exmaple/screen/widgets/toast.dart';
 import 'package:hive_exmaple/utils/color.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:image_picker/image_picker.dart';
-
-import '../../constants/enums/yes_no.dart';
 import '../widgets/full_screen_image/full_screen_image.dart';
 
 class TaskAddScreen extends StatefulWidget {

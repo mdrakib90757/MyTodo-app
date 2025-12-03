@@ -2,6 +2,7 @@ import 'dart:io';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
+// generic are you sure dialog for both iOS and Android
 Future<void> areYouSureDialog({
   required String title,
   required String content,
